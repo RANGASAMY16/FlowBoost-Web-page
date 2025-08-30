@@ -1,0 +1,138 @@
+@import url('https://fonts.googleapis.com/css2?family=Edu+AU+VIC+WA+NT+Hand:wght@400..700&display=swap');
+
+*{
+    top:0px;
+    left:0px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    padding:0px;
+    margin:0px;
+}
+
+img{
+    width:100%;
+    height:800px;
+}
+
+.main-box{
+    position: absolute;
+    border:solid 3px rgb(0, 0, 0);
+    padding:30px;
+    padding-left:225px;
+    padding-right:225px;
+    top:20%;
+    left:25%;
+    backdrop-filter: blur(5px); /* frosted glass effect */
+    border-radius:50px;
+    
+}
+
+.regi{
+    position: absolute;
+    border:solid 3px rgb(0, 0, 0);
+    padding:30px;
+    padding-left:225px;
+    padding-right:225px;
+    top:8%;
+    left:25%;
+    backdrop-filter: blur(5px); /* frosted glass effect */
+    border-radius:50px;
+}
+
+.main-box h1{
+    padding-bottom:10px;
+    font-size:55px;
+}
+
+.regi h1{
+    padding-bottom:10px;
+    font-size:55px;
+}
+
+.main-box h2{
+    padding-bottom:10px;
+    padding-top:10px;
+}
+
+.regi h2{
+    padding-bottom:10px;
+    padding-top:10px;
+}
+
+.main-box input{
+    border-top:none;
+    border-left:none; 
+    border-right:none;
+    padding:10px;
+    color:black;
+    background: transparent;
+    border-bottom:3px solid black;
+    width:315px;
+    outline: none;
+    font-size:20px;
+}
+
+.regi input{
+    border-top:none;
+    border-left:none; 
+    border-right:none;
+    padding:10px;
+    color:black;
+    background: transparent;
+    border-bottom:3px solid black;
+    width:315px;
+    outline: none;
+    font-size:20px;
+}
+
+.links{
+    display:flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+.links h4{
+    padding-top:10px;
+    padding-right:20px;
+    padding-bottom:10px;
+}
+
+button{
+    padding:10px;
+    padding-right:100px;
+    padding-left:100px;
+    font-size: larger;
+    margin-top: 10px;
+    border:none;
+    cursor:pointer;
+    border-radius: 25px;
+}
+
+button:hover{
+    background:linear-gradient(#642bff,#ff22e6);
+    color:rgb(255, 255, 255);
+    font-size: 17px;
+    transition: 0.5s;
+    border:2px solid red;
+    padding-right:70px;
+    padding-left:70px;
+    
+    
+}
+
+a{
+    text-decoration:black;
+    color:purple;
+    font-size:19px;
+}
+
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-thumb{
+    background: linear-gradient(#642bff,#ff22e6);
+    border-radius: 50px;
+}
